@@ -20,7 +20,8 @@ the proof turn green.
 1. Scan: paste `https://github.com/<you>/auditai-playground` into the box at [auditai.sh](https://auditai.sh).
 2. Open the report, press **Prove it in the sandbox** on a finding, wait a few minutes.
 3. Locally, without an account: `npx auditai-scan .`
-4. On pull requests: install the [Audit AI GitHub App](https://github.com/apps/auditai-sh) on this repository and open a PR.
+4. Inside Claude Code or Cursor: `claude mcp add auditai -- npx -y auditai-mcp` (see [auditai.sh/docs/mcp](https://auditai.sh/docs/mcp)).
+5. Need an independent penetration test for SOC 2 or an enterprise security review? See [auditai.sh/enterprise](https://auditai.sh/enterprise).
 
 Fork it to try it on your own account. The fixes are yours to apply; the point is to see a bug go
 from "likely" to "reproduced" to "fixed and verified".
